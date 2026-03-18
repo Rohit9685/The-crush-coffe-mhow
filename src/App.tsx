@@ -72,7 +72,7 @@ const GALLERY = [
   'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&q=80&w=600',
 ];
 
-const MAP_IFRAME_URL = "https://maps.app.goo.gl/sy1UMg3Ay5j3amrT6";
+const MAP_IFRAME_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.123456789012!2d75.7658!3d22.5684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDM0JzA2LjIiTiA3NcKwNDUnNTYuOSJF!5e0!3m2!1sen!2sin!4v1621234567890!5m2!1sen!2sin";
 
 // --- Components ---
 
@@ -570,7 +570,7 @@ const Location = () => {
 
               <div className="pt-4 flex flex-wrap gap-4">
                 <a 
-                  href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(ADDRESS)}`}
+                  href={`https://maps.app.goo.gl/sy1UMg3Ay5j3amrT6`}
                   target="_blank"
                   className="inline-flex items-center gap-2 bg-coffee-accent text-white px-8 py-4 rounded-full font-bold hover:scale-105 transition-transform"
                 >
