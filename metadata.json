@@ -1,0 +1,5 @@
+{
+  "name": "The Crush Coffee - Mhow's Favorite Hangout",
+  "description": "Modern, aesthetic cafe website for The Crush Coffee in Mhow. Best coffee, pasta, and vibes.",
+  "requestFramePermissions": ["geolocation"]
+}
